@@ -11,9 +11,9 @@ Este repositório tem só os instaladores. O vídeo e o áudio vão direto de um
 
 ## Atualizar
 
-A partir da versão 1.2.0, a tela inicial avisa quando há versão nova. Toque em **Atualizar** nos dois celulares.
+A partir da versão 1.2.1, a tela inicial avisa quando há versão nova. Toque em **Atualizar** nos dois celulares.
 
-Quem tem a 1.1.0 instala a versão nova por cima uma vez.
+Quem tem uma versão anterior instala a versão nova por cima uma vez.
 
 ---
 
