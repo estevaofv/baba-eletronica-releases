@@ -6,8 +6,12 @@ Este repositório tem só os instaladores. O vídeo e o áudio vão direto de um
 
 ## Instalar
 
-1. Nos dois celulares (Android 8 ou superior), abra a [última versão](https://github.com/estevaofv/baba-eletronica-releases/releases/latest) e baixe o arquivo `.apk`.
+1. Nos dois celulares (Android 8 ou superior), baixe o [instalador](https://github.com/estevaofv/baba-eletronica-releases/releases/latest/download/baba-eletronica.apk). As novidades estão na [última versão](https://github.com/estevaofv/baba-eletronica-releases/releases/latest).
 2. Abra o arquivo e permita "instalar apps desconhecidos" quando o Android pedir.
+
+## Assistir num iPhone ou sem instalar
+
+O celular do quarto precisa ser Android e ter o app. Quem assiste pode usar o navegador, na mesma rede: na estação do bebê, abra a opção do navegador e leia o QR code com a câmera do outro celular. Pelo navegador não dá para falar com o bebê, e a página precisa ficar aberta.
 
 ## Atualizar
 
