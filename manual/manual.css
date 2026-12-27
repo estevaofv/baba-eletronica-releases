@@ -1,0 +1,22 @@
+:root{--tinta:#20264a;--sua:#565f8c;--linha:#cfd4ea;--papel:#fff;--claro:#f1f3fb;--realce:#8a4b00}
+body{background:var(--papel);color:var(--tinta);font-size:1.08rem}
+.faixa{background:#0e1226;color:#e9ebf8}.faixa .in{max-width:76rem;margin:auto;padding:1rem 1.5rem;display:flex;gap:1.6rem;align-items:center;flex-wrap:wrap}.faixa a{text-decoration:none}.marca{display:flex;align-items:center;gap:.6rem;font:700 1.15rem Bricolage;margin-right:auto}.marca svg{width:2rem;height:2rem}.faixa .bt{padding:.65rem 1rem;font-size:1rem}
+.folha{max-width:76rem;margin:auto;padding:0 1.5rem;display:grid;grid-template-columns:16rem minmax(0,46rem);gap:4.5rem}
+.indice{position:sticky;top:0;align-self:start;max-height:100vh;overflow:auto;padding:3.4rem 0 2rem;font-size:1rem}.indice ol{list-style:none;margin:0;padding:0}.indice a{display:block;padding:.36rem 0 .36rem .9rem;border-left:3px solid var(--linha);text-decoration:none;color:var(--sua);line-height:1.35}.indice a:hover{color:var(--tinta)}.indice [aria-current]{border-color:#d99a2b;color:var(--tinta);font-weight:600}
+main{padding:3rem 0 6rem}main h1{font-size:clamp(2.4rem,5vw,3.5rem)}main .sob{font-size:1.25rem;color:var(--sua);margin:1rem 0 0}
+section{padding-top:3.2rem}section h2{font-size:2.1rem;margin-bottom:1rem}h3{font-size:1.35rem;margin:2rem 0 .5rem;letter-spacing:-.01em}
+main a{color:#3f4bb0}main ol.passos{counter-reset:p;list-style:none;padding:0}ol.passos li{counter-increment:p;position:relative;padding:0 0 1.1rem 3.1rem}ol.passos li::before{content:counter(p);position:absolute;left:0;top:-.1rem;width:2.1rem;height:2.1rem;border-radius:50%;background:#f2c879;color:#2b2000;font:700 1.1rem/2.1rem Bricolage;text-align:center}
+table{border-collapse:collapse;width:100%;margin:1.2rem 0;font-size:1.02rem;line-height:1.45}th{text-align:left;font-weight:650;border-bottom:2px solid var(--tinta);padding:.5rem .8rem .5rem 0}td{border-bottom:1px solid var(--linha);padding:.65rem .8rem .65rem 0;vertical-align:top}td:first-child{font-weight:600}
+.telas{display:flex;gap:1.4rem;margin:1.6rem 0;flex-wrap:wrap}.telas figure{margin:0;width:12.6rem}.telas img{display:block;width:100%;height:auto;border-radius:1.4rem;border:5px solid #20264a;background:#0e1226}.telas figcaption{font-size:.95rem;color:var(--sua);line-height:1.35;margin-top:.6rem}
+.nota,.cuidado{border-radius:.7rem;padding:1rem 1.2rem;margin:1.4rem 0;background:var(--claro)}.cuidado{background:#fff1d6}.cuidado b:first-child{color:var(--realce)}
+.capa-pdf{display:none}.rolar{overflow-x:auto}
+@media(max-width:900px){.folha{grid-template-columns:1fr;gap:0}.indice{position:static;max-height:none;padding:2rem 0 0}main{padding-top:2.4rem}.telas figure{width:calc(50% - .7rem);max-width:12.6rem}}
+@media print{
+ @page{size:A4;margin:18mm 17mm 20mm}
+ body{font-size:10.6pt;line-height:1.5}.faixa,.no-pdf,main>.abre{display:none!important}.folha{display:block;padding:0;max-width:none}main{padding:0}main a{color:inherit;text-decoration:none}main a[href^=http]{text-decoration:underline}
+ .capa-pdf{display:flex;flex-direction:column;height:255mm;break-after:page}.capa-pdf img.f{width:100%;height:125mm;object-fit:cover;object-position:0 70%;border-radius:4mm}.capa-pdf h1{font-size:40pt;margin-top:14mm}.capa-pdf p{font-size:14pt;color:var(--sua);margin:4mm 0 0}.capa-pdf .pe{margin-top:auto;display:flex;align-items:center;gap:6mm;font-size:10.5pt;color:var(--sua)}.capa-pdf .pe img{width:28mm}
+ .indice{position:static;max-height:none;padding:0;break-after:page;font-size:12pt}.indice::before{content:'Neste manual';font:700 24pt Bricolage;display:block;margin-bottom:6mm}.indice a{border:0;border-bottom:1px solid var(--linha);padding:2.6mm 0;color:var(--tinta)}.indice [aria-current]{font-weight:400;border-color:var(--linha)}td{padding:1.8mm 3mm 1.8mm 0}
+ section{padding-top:9mm}section.pag{break-before:page;padding-top:0}section h2{font-size:21pt;break-after:avoid}h3{font-size:13pt;break-after:avoid;margin-top:6mm}
+ main p,main ul,figure,.nota,.cuidado,tr,ol.passos li{break-inside:avoid}.telas{gap:7mm;flex-wrap:nowrap;break-inside:avoid}.telas figure{width:38mm}.telas img{border-width:1mm;border-radius:4mm}.telas figcaption{font-size:9pt}
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}

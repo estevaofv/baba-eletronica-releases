@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Babá Eletrônica: dois celulares, um no quarto e outro com você</title>
+<meta name="description" content="App grátis para Android que transforma dois celulares em babá eletrônica com vídeo, som, aviso de choro e canções de ninar. Funciona sem internet e sem conta.">
+<meta name="theme-color" content="#0e1226">
+<link rel="canonical" href="https://estevaofv.github.io/baba-eletronica-releases/">
+<meta property="og:title" content="Babá Eletrônica: o celular da gaveta vira babá eletrônica">
+<meta property="og:description" content="Vídeo, som, aviso de choro e canções de ninar entre dois celulares. Grátis, sem conta e sem internet.">
+<meta property="og:image" content="https://estevaofv.github.io/baba-eletronica-releases/img/capa.jpg"><meta property="og:type" content="website"><meta property="og:url" content="https://estevaofv.github.io/baba-eletronica-releases/"><meta property="og:locale" content="pt_BR">
+<link rel="icon" href="img/icone.svg" type="image/svg+xml">
+<link rel="preload" href="fontes/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/base.css"><link rel="stylesheet" href="css/icones.css"><link rel="stylesheet" href="css/simulador.css"><link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo">
+  <a class="marca" href="#inicio"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#222a52"/><path transform="translate(3.4 3.6)" d="M15.5 22c1.05 0 2.05-.16 3-.46-4.06-1.27-7-5.06-7-9.54s2.94-8.27 7-9.54C17.55 2.16 16.55 2 15.5 2c-5.52 0-10 4.48-10 10s4.48 10 10 10z" fill="#f2c879"/><path d="m22.5 10 .9 2.2 2.2.9-2.2.9-.9 2.2-.9-2.2-2.2-.9 2.2-.9z" fill="#fff"/></svg>Babá Eletrônica</a>
+  <nav aria-label="Principal"><a href="#experimente">Experimente</a><a href="#video">Vídeo</a><a href="manual/">Manual</a><a href="pitch/">Apresentação</a></nav>
+  <a class="bt" data-baixar href="https://github.com/estevaofv/baba-eletronica-releases/releases/latest/download/baba-eletronica.apk" aria-label="Baixar o app"><i class="i i-download"></i><span>Baixar</span></a>
+</header>
+<main id="conteudo">
+
+<section class="hero" id="inicio">
+  <img src="img/cenas/quarto.webp" width="1672" height="941" fetchpriority="high" alt="Quarto à noite: um celular num apoio de madeira sobre a cômoda, virado para o berço (imagem ilustrativa)">
+  <div class="larg"><div class="hero-tx">
+    <h1>O celular da gaveta vira babá eletrônica</h1>
+    <p>Instale o mesmo app em dois celulares Android. Um fica no quarto e o outro com você. É grátis, sem conta, e funciona sem internet.</p>
+    <div class="bts"><a class="bt" data-baixar href="https://github.com/estevaofv/baba-eletronica-releases/releases/latest/download/baba-eletronica.apk"><i class="i i-download"></i>Baixar para Android</a><a class="bt sec" href="#experimente">Experimentar aqui</a></div>
+  </div></div>
+</section>
+
+<section class="noite" aria-label="Uma noite com o app">
+  <canvas id="cena" aria-hidden="true"></canvas>
+  <div class="passos">
+    <article class="passo"><div><div><time>21h10</time><h2>Leia o código e pronto</h2><p>O celular do quarto mostra um QR code. O seu lê, e os dois se conectam. Não há cadastro nem senha para criar.</p><img class="fixa" src="img/telas/qr.webp" alt="Tela do quarto com o QR code" loading="lazy"></div></div></article>
+    <article class="passo"><div><div><time>21h14</time><h2>Você vê e ouve o quarto</h2><p>O vídeo vai direto de um celular para o outro. Precisa do seu para outra coisa? Deixe só o áudio.</p><img class="fixa" src="img/telas/pais.webp" alt="Vídeo do berço no celular dos pais" loading="lazy"></div></div></article>
+    <article class="passo"><div><div><time>0h40</time><h2>Chorou, o seu celular avisa</h2><p>O próprio celular do quarto separa choro de outros sons. O seu toca, vibra e ganha uma borda âmbar.</p><img class="fixa" src="img/telas/choro.webp" alt="Aviso de choro no quarto" loading="lazy"></div></div></article>
+    <article class="passo"><div><div><time>0h41</time><h2>Acalme sem entrar no quarto</h2><p>Aperte para falar e a sua voz sai lá. Como num rádio: solte para voltar a ouvir.</p><img class="fixa" src="img/telas/falando.webp" alt="Botão de falar ligado" loading="lazy"></div></div></article>
+    <article class="passo"><div><div><time>3h20</time><h2>Chuva e luz, do sofá ou da cama</h2><p>Ponha um ruído de chuva para tocar no quarto e use a tela de lá como abajur vermelho, âmbar ou branco.</p><img class="fixa" src="img/telas/musicas_chuva.webp" alt="Lista de ruídos com a chuva tocando" loading="lazy"></div></div></article>
+  </div>
+</section>
+
+<section class="simula" id="experimente">
+  <div class="larg"><div class="cab"><h2>Experimente aqui mesmo</h2><p class="intro">Estes dois celulares conversam entre si, como no app. Faça o bebê chorar, apague o abajur, acenda a luz pelo celular dos pais.</p></div>
+  <div id="simulador"></div><noscript><p>A simulação precisa de JavaScript.</p></noscript></div>
+</section>
+
+<section class="filme" id="video">
+  <div class="larg"><h2>Veja em um minuto</h2>
+  <div class="grade"><div>
+    <video id="filme" controls playsinline preload="none" poster="video/capa.jpg" width="1920" height="1080"><source src="video/baba-eletronica.mp4" type="video/mp4"><track kind="captions" srclang="pt-BR" label="Português" src="video/legendas.vtt"></video>
+    <div class="agora"><p id="agora-tx">Escolha um trecho ou aperte o play.</p><button class="bt sec" id="testar" type="button" hidden></button></div></div>
+  <ol class="caps" id="caps"></ol></div></div>
+</section>
+
+<section class="traz">
+  <div class="larg"><h2>O que vem no app</h2>
+  <dl>
+    <div><dt>Avisos com som próprio</dt><dd>Choro, barulho, movimento, bateria fraca e conexão perdida. Cada um liga, desliga e toca do seu jeito.</dd></div>
+    <div><dt>24 canções e 8 ruídos</dt><dd>De “Boi da cara preta” a Brahms, mais chuva, mar, ventilador e ruído branco, com temporizador. Também tocam com um celular só.</dd></div>
+    <div><dt>Visão noturna</dt><dd>Clareia a imagem sozinha quando o quarto escurece. Precisa de um mínimo de luz.</dd></div>
+    <div><dt>Tela apagada no quarto</dt><dd>A tela fica preta para não iluminar o berço, e a câmera continua ligada.</dd></div>
+    <div><dt>Gravação nos dois celulares</dt><dd>Salve no seu, no do quarto ou em ambos. A gravação no quarto continua mesmo se a conexão cair.</dd></div>
+    <div><dt>Histórico da noite</dt><dd>A que horas chorou, por quanto tempo, e quando a conexão caiu. Guarda até mil registros dos últimos 14 dias.</dd></div>
+    <div><dt>iPhone e computador assistem</dt><dd>Abra pelo navegador, sem instalar nada: vídeo, som, avisos e comandos. Para falar com o bebê, gravar no próprio aparelho ou escolher os sons, use o app.</dd></div>
+    <div><dt>Até quatro celulares vendo</dt><dd>Pai, mãe, avó e quem mais estiver em casa, ao mesmo tempo.</dd></div>
+  </dl></div>
+</section>
+
+<section class="rede">
+  <img src="img/cenas/viagem.webp" width="1672" height="941" loading="lazy" alt="Quarto de cabana à noite, com berço de viagem e um celular na mesa de cabeceira (imagem ilustrativa)">
+  <div class="larg"><h2>Funciona até onde não há internet</h2>
+  <div class="modos">
+    <div><h3><i class="i i-router"></i>Em casa, no seu Wi-Fi</h3><p>Os dois celulares usam o roteador. Alcança a casa toda onde o sinal chega, e a internet continua funcionando neles.</p></div>
+    <div><h3><i class="i i-wifi_tethering"></i>Fora de casa, em rede própria</h3><p>Na casa da avó, no hotel ou no sítio, o celular do quarto cria um Wi-Fi só para os dois. O QR code já leva o acesso.</p></div>
+  </div></div>
+</section>
+
+<section class="franco">
+  <div class="larg duas">
+    <div><h2>O quarto fica entre vocês</h2><ul>
+      <li><b>Sem conta e sem nuvem.</b> Vídeo e áudio não passam por servidor nenhum.</li>
+      <li><b>Imagem e som cifrados</b> de um celular ao outro.</li>
+      <li><b>O choro é reconhecido no próprio celular.</b> Nenhum som sai dele para isso.</li>
+      <li><b>Quem lê o QR code entra.</b> Trate-o como uma senha.</li></ul></div>
+    <div><h2>O que ele não faz</h2><ul>
+      <li><b>Não substitui um adulto por perto</b> nem um equipamento certificado.</li>
+      <li><b>Erra de vez em quando.</b> Em 432 gravações de teste, reconheceu 38 de 40 choros e confundiu 2 de 392 outros sons.</li>
+      <li><b>Não enxerga no escuro total.</b> A visão noturna não é infravermelha: deixe uma luz fraca.</li>
+      <li><b>Um ruído alto encobre o choro.</b> Se puser chuva para tocar, deixe baixo. Enquanto você fala com o bebê, o aviso de choro espera.</li>
+      <li><b>Ainda é novo.</b> Os testes até aqui foram em emulador. Experimente com alguém acordado antes de confiar nele.</li></ul></div>
+  </div>
+</section>
+
+<section class="duvidas">
+  <div class="larg"><h2>Perguntas de quem vai instalar</h2>
+    <details><summary>Serve um celular velho?<i class="i i-expand_more"></i></summary><p>Serve, com Android 8 ou mais novo, câmera e microfone funcionando. Deixe-o no carregador: câmera, microfone e Wi-Fi ficam ligados a noite toda.</p></details>
+    <details data-so="apk"><summary>Por que o Android pede permissão para instalar?<i class="i i-expand_more"></i></summary><p>Porque o arquivo vem deste site, e não da Play Store. O Android pergunta uma vez se você confia na origem. Depois, o próprio app avisa quando há versão nova.</p></details>
+    <details><summary>Até que distância funciona?<i class="i i-expand_more"></i></summary><p>Até onde o Wi-Fi chega. Depende da casa, das paredes e dos aparelhos. Faça um teste andando com o celular, e deixe o aviso de conexão perdida ligado.</p></details>
+    <details><summary>Dá para ver de fora de casa?<i class="i i-expand_more"></i></summary><p>Não. O vídeo nunca sai da rede local, e é isso que dispensa conta e servidor.</p></details>
+    <details><summary>O segundo celular pode ser um iPhone?<i class="i i-expand_more"></i></summary><p>Pode, para assistir. No celular do quarto, que precisa ser Android, toque em “Abrir no navegador” e leia os códigos com a câmera do iPhone. A página precisa ficar aberta, com a tela ligada.</p></details>
+    <details><summary>Quanto custa?<i class="i i-expand_more"></i></summary><p>Nada. Não há assinatura, anúncio nem versão paga.</p></details>
+  </div>
+</section>
+
+<section class="amanhecer" id="baixar">
+  <div class="larg"><div class="cta"><div><time>6h05</time><h2>Bom dia. Dormiram?</h2>
+    <p>Instale nos dois celulares, leia o QR code e faça o primeiro teste ainda hoje, com calma.</p>
+    <div class="bts"><a class="bt" data-baixar href="https://github.com/estevaofv/baba-eletronica-releases/releases/latest/download/baba-eletronica.apk"><i class="i i-download"></i>Baixar para Android</a><a class="bt sec" href="manual/"><i class="i i-menu_book"></i>Ler o manual</a></div></div>
+    <div class="qr"><img src="img/qr-site.svg" alt="QR code para abrir esta página no celular" width="200" height="200">Aponte a câmera do celular para abrir esta página nele</div></div>
+  <footer><p>Feito por <a href="https://github.com/estevaofv">Estevão Fonseca Veiga</a>. As fotos de ambiente foram geradas por computador; as telas são do app.</p><a href="manual/manual.pdf">Manual em PDF</a><a href="pitch/">Apresentação</a><a href="licencas.txt">Licenças</a></footer></div>
+</section>
+</main>
+<script src="config.js"></script><script src="js/site.js" type="module"></script>
+</body></html>
