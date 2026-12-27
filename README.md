@@ -4,6 +4,8 @@ Transforma dois celulares Android em uma babá eletrônica, com vídeo, som e co
 
 Este repositório tem só os instaladores. O vídeo e o áudio vão direto de um celular para o outro e não passam por nenhum servidor.
 
+**[Conheça o app](https://estevaofv.github.io/baba-eletronica-releases/)**: vídeo e simulação para experimentar. Há também o [manual](https://estevaofv.github.io/baba-eletronica-releases/manual/) ([PDF](https://estevaofv.github.io/baba-eletronica-releases/manual/manual.pdf)) e uma [apresentação](https://estevaofv.github.io/baba-eletronica-releases/pitch/).
+
 ## Instalar
 
 1. Nos dois celulares (Android 8 ou superior), baixe o [instalador](https://github.com/estevaofv/baba-eletronica-releases/releases/latest/download/baba-eletronica.apk). As novidades estão na [última versão](https://github.com/estevaofv/baba-eletronica-releases/releases/latest).
